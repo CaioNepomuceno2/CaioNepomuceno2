@@ -10,6 +10,9 @@ dos dados.
   disponibilidade e assertividade, consultas em Oracle/SQL, dashboards em Power BI e robôs de automação (RPA)
   para o setor elétrico
 
+📂 **Portfólio:** [portfolio-dados](https://github.com/CaioNepomuceno2/portfolio-dados) reúne os principais casos
+com pergunta, método e resultado, além de três exemplos para pequenos negócios.
+
 ##  Stack
 
 **Dados:**
@@ -59,12 +62,13 @@ Cada um valida os resultados contra baselines e números oficiais e explica as p
 | Projeto | Pergunta | Resultado principal |
 |---|---|---|
 | [Curtailment de eólicas e solares](https://github.com/CaioNepomuceno2/renewables-curtailment) | Quanta energia renovável o Brasil está jogando fora, onde e por quê? | 39 TWh cortados em 12 meses (22% da geração possível); previsor do dia seguinte erra 34% menos que a persistência |
-| [Previsão de carga × ONS](https://github.com/CaioNepomuceno2/ons-load-forecast) | Um modelo aberto prevê a carga de amanhã tão bem quanto o ONS? | Empata no SIN e erra menos no Sul, Nordeste e Norte; a média modelo + ONS reduz o erro do ONS em 12% |
+| [Previsão de carga × ONS](https://github.com/CaioNepomuceno2/ons-load-forecast) | Um modelo aberto prevê a carga de amanhã tão bem quanto o ONS? | Empata no SIN e erra menos no Sul, Nordeste e Norte; a média modelo + ONS reduz o erro do ONS em 15% |
 
 ##  Outros projetos
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [Drone evolutivo](https://github.com/CaioNepomuceno2/drone-neuroevolution) | Drones que aprendem sozinhos a inspecionar uma linha de transmissão; rede neural e algoritmo genético escritos do zero. Em percursos novos, o melhor passa por 18 isoladores e termina 62% dos voos | Python, NumPy, pygame |
 <!-- | [Controle financeiro pessoal](https://github.com/CaioNepomuceno2/controle-financeiro-pessoal) | Projeção de fluxo de caixa de 18 meses com regras brasileiras (fatura de cartão, 13º, INSS), simuladores e testes | Python, Streamlit, SQLite, pytest | -->
 <!-- | [Independência financeira](https://github.com/CaioNepomuceno2/independencia-financeira) | Planejador financeiro em grade de 18 meses: dívidas, cartões, financiamentos e meta de patrimônio | React, TypeScript, Vite, Tailwind | -->
 | [Envio de e-mails com Python](https://github.com/CaioNepomuceno2/Basic_Email_Send) | CLI com templates, anexos, simulação, controle de ritmo e testes | Python, SMTP, Jinja2, pytest |
